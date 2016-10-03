@@ -5,8 +5,8 @@
 * [GSOT05C-E3-08](http://www.mouser.com/Search/ProductDetail.aspx?qs=S660mHfF5o3O8BVbua%252buVg%3d%3d): For USB D+/-, from FRDM
 * [BLM18SG331TN1D](http://www.mouser.com/ProductDetail/Murata-Electronics/BLM18SG331TN1D/?qs=sGAEpiMZZMukHu%252bjC5l7YUIKxIeircBskzhX2YS0OLc%3d): For USB VBUS & shield, from FRDM
 * TODO:
-** OpenSDA
-** Anything else from FRDM I need
+ * OpenSDA
+ * Anything else from FRDM I need
 
 # FW
 * [tmk_keyboard](https://github.com/tmk/tmk_keyboard)
