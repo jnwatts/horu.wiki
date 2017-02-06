@@ -8,6 +8,7 @@
 * [UX60SC-MB-5S8](http://www.mouser.com/ProductDetail/Hirose-Connector/UX60SC-MB-5S8): Used on HHKB, looks sturdy enough
 * [GSOT05C-E3-08](http://www.mouser.com/Search/ProductDetail.aspx?qs=S660mHfF5o3O8BVbua%252buVg%3d%3d): For USB D+/-, from FRDM
 * [BLM18SG331TN1D](http://www.mouser.com/ProductDetail/Murata-Electronics/BLM18SG331TN1D/?qs=sGAEpiMZZMukHu%252bjC5l7YUIKxIeircBskzhX2YS0OLc%3d): For USB VBUS & shield, from FRDM
+* [649-202112100010C4LF](http://www.mouser.com/ProductDetail/Amphenol-FCI/20021121-00010C4LF/) 10-pin SWD/JTAG header
 
 # OpenSDA portion
 * [MK20DX128VFM5](http://www.mouser.com/search/ProductDetail.aspx?R=0virtualkey0virtualkeyMK20DX128VFM5)
