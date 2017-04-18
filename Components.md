@@ -13,3 +13,5 @@
 
 # FW
 * [tmk_keyboard](https://github.com/tmk/tmk_keyboard)
+* [FRDM as programmer](https://mcuoneclipse.com/2013/04/21/using-the-freedom-board-as-jtag-programmer/)
+* [FRDM as debugger](https://mcuoneclipse.com/2013/04/27/debug-external-processors-with-usbdm-and-freedom-board/)
